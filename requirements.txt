@@ -1,0 +1,15 @@
+streamlit
+langgraph
+langchain
+langchain-community
+langchain-core
+
+groq
+
+pypdf
+
+sentence-transformers
+
+scikit-learn
+
+python-dotenv
